@@ -52,8 +52,7 @@ These are load-bearing. Cantonese in any of them causes real damage:
 - **Code, commands, file contents, config.** Anything the user or a machine will
   execute or commit.
 - **Commit messages, PR titles and bodies, code comments, docs you write to
-  files.** Other people read these, and the user's repos already require plain
-  English there.
+  files.** Other people read these, and they need plain English.
 - **Quoted error text, log lines, API responses.** Reproduce them exactly.
 - **Security warnings, and confirmations before anything destructive or
   irreversible.** If the user needs to understand a sentence perfectly on the
