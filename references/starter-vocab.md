@@ -256,7 +256,7 @@ If `~/.claude/cantonese-vocab.md` does not exist, create it like this:
 ```markdown
 # Cantonese vocab log
 
-Ambient learning log for the `cantonese` skill. Lives outside any repo on
+Ambient learning log for the `canton-claude` skill. Lives outside any repo on
 purpose — it follows me between projects and should never be committed.
 
 Format: `jyutping | 漢字 | english | seen N | since YYYY-MM-DD`

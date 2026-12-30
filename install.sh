@@ -15,12 +15,6 @@ dest="${HOME}/.claude/skills/canton-claude"
 
 mkdir -p "${HOME}/.claude/skills"
 
-# Clear the pre-rename install, if this machine has one.
-if [ -e "${HOME}/.claude/skills/cantonese" ] || [ -L "${HOME}/.claude/skills/cantonese" ]; then
-  echo "Removing old install at ${HOME}/.claude/skills/cantonese"
-  rm -rf "${HOME}/.claude/skills/cantonese"
-fi
-
 if [ -e "$dest" ] || [ -L "$dest" ]; then
   echo "Replacing existing install at $dest"
   rm -rf "$dest"
